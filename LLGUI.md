@@ -2,3 +2,5 @@
 2. signup/portVocTest - create and change its permission to 777
 3. php/planStat - create and change its permission to 777
 4. smf/settings.php - change url related stuff
+5. editor/audio_api - check if server xml exist
+6. editor/audiolist - chmod 777
