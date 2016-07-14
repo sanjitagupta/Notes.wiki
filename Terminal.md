@@ -1,3 +1,3 @@
-sudo rm -rf llgui
-sudo cp -R llgui llgui-07132016
-sudo mkdir llgui-07132016
+1. sudo rm -rf llgui
+1. sudo cp -R llgui llgui-07132016
+1. sudo mkdir llgui-07132016
