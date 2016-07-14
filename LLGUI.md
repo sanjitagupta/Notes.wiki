@@ -10,4 +10,6 @@
 
 9. Media folder should be named based on server name 'nlt02_media'
 
+10. setlocale(LC_ALL, 'fr_CA.utf-8');
+
 
